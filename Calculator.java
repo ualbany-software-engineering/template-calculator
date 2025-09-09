@@ -20,19 +20,19 @@ public class Calculator
         Scanner operators = new Scanner(System.in); 
         Scanner operands = new Scanner(System.in); 
     } 
-
-    public int addition(int x, int y) 
-    { 
-       //return x + y; 
+   public int multiplication(int x, int y) 
+    {     
+       return x * y; 
     } 
     public int subtraction(int x, int y) 
     { 
        //return x - y; 
     } 
-    public int multiplication(int x, int y) 
-    {     
-       //return x * y; 
+    public int addition(int x, int y) 
+    { 
+       //return x + y; 
     } 
+  
     public int division(int x, int y) 
     { 
        //solution = x / y; 
@@ -57,7 +57,7 @@ public class Calculator
                break; 
              case(3): 
                  System.out.println(multiplication(x, y)); 
-             //  operands.next(); 
+               //operands.next(); 
                break; 
              case(4): 
                  System.out.println(division(x, y));
