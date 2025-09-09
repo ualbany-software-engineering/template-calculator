@@ -21,6 +21,10 @@ public class Calculator
         Scanner operands = new Scanner(System.in); 
     } 
 
+    public int multiplication(int x, int y) 
+    {     
+       return x * y; 
+    } 
     public int addition(int x, int y) 
     { 
        //return x + y; 
@@ -29,14 +33,10 @@ public class Calculator
     { 
        //return x - y; 
     } 
-    public int multiplication(int x, int y) 
-    {     
-       //return x * y; 
-    } 
     public int division(int x, int y) 
     { 
-       //solution = x / y; 
-       //return solution; 
+       solution = x / y; 
+       return solution; 
     } 
 
     public void calc(int ops){
